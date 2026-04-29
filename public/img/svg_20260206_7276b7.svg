@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e55a2b" />
+      <stop offset="100%" stop-color="#ff6b35" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Ромб-фон -->
+  <rect 
+    x="12" 
+    y="12" 
+    width="40" 
+    height="40" 
+    rx="8" 
+    fill="url(#bgGradient)" 
+    transform="rotate(45 32 32)"
+  />
+  
+  <!-- Иконка молнии - ещё больше и центрированная -->
+  <g transform="translate(32, 32)">
+    <g transform="translate(-11, -11) scale(1.4)">
+      <path d="M11.251.068a.5.5 0 0 1 .227.58L9.677 6.5H13a.5.5 0 0 1 .364.843l-8 8.5a.5.5 0 0 1-.842-.49L6.323 9.5H3a.5.5 0 0 1-.364-.843l8-8.5a.5.5 0 0 1 .615-.09z" fill="#fff"/>
+    </g>
+  </g>
+</svg>
